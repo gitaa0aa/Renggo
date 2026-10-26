@@ -140,5 +140,3 @@ routes/web.php             → seluruh route aplikasi
 - Statistik "jumlah kunjungan halaman" dicatat otomatis oleh middleware `LogActivity` setiap kali halaman detail UMKM dibuka.
 - Warna & komponen glassmorphism (biru terang, rounded corners besar, soft shadow) didefinisikan sebagai utility class di `resources/css/app.css` (`.glass`, `.glass-strong`, `.card`, `.btn-primary`, dll.) supaya konsisten di semua halaman.
 =======
-# Renggo
->>>>>>> 4767605c3ce316d4e0220ef7bf126e1e2ad0c176
